@@ -1,0 +1,15 @@
+INVENTORY.addBook(new Book(
+    "Domain-Driven Design",
+    "Eric Evans",
+    "Addison-Wesley",
+    2003,
+    new BigDecimal("60.00")
+));
+
+INVENTORY.addBook(new Book(
+    "Java Concurrency in Practice",
+    "Brian Goetz",
+    "Addison-Wesley",
+    2006,
+    new BigDecimal("50.00")
+));
