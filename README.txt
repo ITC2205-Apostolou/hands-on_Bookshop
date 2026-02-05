@@ -26,5 +26,6 @@ Error Handling:
 How to Run:
 1. Compile: javac BookstoreApp.java
 2. Run: java BookstoreApp
+3. Enjoy! That's it, you've got it working ;)
 
 Designed for clarity, extensibility, and real-world bookstore workflows.
